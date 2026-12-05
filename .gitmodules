@@ -183,7 +183,7 @@
 	url = https://github.com/thenumbernine/vec-lua
 	branch = master
 [submodule "lua/super_metroid_randomizer"]
-	path = lua/super_metroid_randomizer
+	path = lua/super-metroid-randomizer
 	url = https://github.com/thenumbernine/super-metroid-randomizer-lua
 	branch = master
 [submodule "lua/gui"]
